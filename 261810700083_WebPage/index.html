@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeQuest | Sample Event Page</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        footer {
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+    <header id="main-header">
+        <div class="header-content">
+            <p class="eyebrow">A SAMPLE CODING EVENT</p>
+            <h1>CodeQuest</h1>
+            <p class="tagline">Think. Code. Create. Learn together.</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About the Event</h2>
+            <p>
+                Welcome to CodeQuest, a sample event created for learning and
+                practising web development. The event is planned across
+                <strong>Day 1<sup>st</sup> to Day 3<sup>rd</sup></strong>,
+                with activities that encourage creativity, logic and teamwork.
+                This sample event is open to <em>every</em> learner.
+            </p>
+            <p class="motto"><i>ज्ञानं परमं बलम्</i> — Knowledge is the greatest strength.</p>
+            <p class="notice">
+                <em>This is a practice page and is <strong>not linked to any real event</strong>.</em>
+            </p>
+        </section>
+
+        <section id="events">
+            <h2>Events</h2>
+
+            <div class="event-card">
+                <h3 style="color: #d35400;">CodeSprint</h3>
+                <p>A fun coding challenge to practise problem-solving. <b>Team size: 2 learners.</b></p>
+            </div>
+
+            <div class="event-card">
+                <h3>H<sub>2</sub>O Rocket Launch</h3>
+                <p>Explore ideas through a creative water-rocket activity. <b>Team size: 3 learners.</b></p>
+            </div>
+
+            <div class="event-card">
+                <h3>Math Mania</h3>
+                <p>Put your mathematical thinking to the test: a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup>. <b>Team size: 2 learners.</b></p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <ul class="contact-list">
+                <li><i class="fa-solid fa-envelope" aria-hidden="true"></i> sample@example.com</li>
+                <li><i class="fa-solid fa-phone" aria-hidden="true"></i> 00000 00000</li>
+                <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Room 101</li>
+            </ul>
+        </section>
+
+        <div class="button-row">
+            <a class="button" href="#events">
+                <i class="fa-solid fa-code" aria-hidden="true"></i> Explore Events
+            </a>
+            <a class="button button-secondary" href="#about">
+                <i class="fa-solid fa-list-check" aria-hidden="true"></i> View Rounds
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© CodeQuest — practice page by [Rajveer Mishra].</p>
+    </footer>
+</body>
+</html>
+
+<!-- The inline color on the CodeSprint h3 wins because inline styles have higher
+     cascade priority than the external stylesheet's h3 element selector. -->
